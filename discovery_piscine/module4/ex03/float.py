@@ -1,3 +1,4 @@
+#!/usr/bin/python3
 number=float(input("Give me a number: "))
 
 if number.is_integer():
