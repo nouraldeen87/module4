@@ -7,5 +7,5 @@ total_d= first_number / second_number
 print("Thank you!")
 print(f"{first_number} + {second_number} = {total_p}")
 print(f"{first_number} - {second_number} = {total_n}")
-print(f"{first_number} / {second_number} = {total_d}")
+print(f"{first_number} // {second_number} = {total_d}")
 print(f"{first_number} * {second_number} = {total_m}")
